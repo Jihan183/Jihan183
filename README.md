@@ -198,7 +198,7 @@ I am continuously developing my knowledge and skills in:
 - Quantitative Finance
 - Algorithmic Trading
 - Data Science and Statistics
-- Cybersecurity and Ethical Hacking
+- Cybersecurity and Reseaching
 - Automation Engineering
 - Mathematics and Educational Technology
 
